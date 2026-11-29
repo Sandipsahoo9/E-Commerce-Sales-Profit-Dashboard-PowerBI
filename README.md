@@ -166,8 +166,8 @@ The raw data is in the [`data/`](data/) folder as two related CSV files.
 
 ## 👤 Author
 
-**Your Name**
+**Sandip Sahoo**
 📧sandipsahoo9999@gmail.com
-🔗 [LinkedIn][https://linkedin.com/in/sandipsahoo97/] | [GitHub](https://github.com/your-username)
+🔗 [LinkedIn][https://linkedin.com/in/sandipsahoo97/] | [GitHub][https://github.com/Sandipsahoo9]
 
 ⭐ If you found this project useful, consider giving it a star!
