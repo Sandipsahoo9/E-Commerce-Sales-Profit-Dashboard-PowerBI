@@ -21,7 +21,7 @@ The dashboard helps answer questions such as:
 
 **Interactive filters (State slicer and Quarter buttons)**
 
-![State Slicer](images/state-filter.png)
+![State Slicer](state-filter.png)
 
 **Quarter-wise view (Q1 selected)**
 
