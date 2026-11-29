@@ -35,7 +35,7 @@ The Quarter buttons and State slicer work together, so every KPI and chart updat
 
 ![Multiple Filters 2](multiple-filters-2.png)
 
-🎥 **Screen recording:** see [`demo/dashboard-demo.mp4`](demo/dashboard-demo.mp4) for a walkthrough of the interactivity.
+🎥 **Screen recording:** see [`demo/dashboard-demo.mp4`](dashboard-demo.mp4) for a walkthrough of the interactivity.
 
 ---
 
