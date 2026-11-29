@@ -31,7 +31,7 @@ The dashboard helps answer questions such as:
 
 The Quarter buttons and State slicer work together, so every KPI and chart updates to the combined selection.
 
-![Multiple Filters 1](images/multiple-filters-1.png)
+![Multiple Filters 1](multiple-filters-1.png)
 
 ![Multiple Filters 2](images/multiple-filters-2.png)
 
