@@ -23,9 +23,9 @@ The dashboard helps answer questions such as:
 
 ![State Slicer](state-filter.png)
 
-**Quarter-wise view (Q1 selected)**
+**Quarter-wise view (Q3 selected)**
 
-![Quarter Filter](images/quarter-filter.png)
+![Quarter Filter](quarter-filter.png)
 
 **Combining multiple filters (Quarter + State)**
 
