@@ -82,7 +82,7 @@ The Quarter buttons and State slicer work together, so every KPI and chart updat
 
 ## 🗂️ Dataset
 
-The raw data is in the [`data/`](data/) folder as two related CSV files.
+The raw data is in the [`data/`](data) folder as two related CSV files.
 
 **`Orders.csv`** (500 rows): one row per order
 
