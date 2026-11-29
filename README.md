@@ -17,7 +17,7 @@ The dashboard helps answer questions such as:
 
 **Full dashboard**
 
-![Dashboard Overview](images/dashboard-overview.png)
+![Dashboard Overview](dashboard-overview.png)
 
 **Interactive filters (State slicer and Quarter buttons)**
 
